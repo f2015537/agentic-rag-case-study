@@ -1,0 +1,13 @@
+# Environment variables
+.env
+
+# Python virtual environment
+.venv/
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Chroma / vector store data (if persisted locally)
+chroma_db/
+*.sqlite3
